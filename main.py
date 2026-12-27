@@ -72,6 +72,17 @@ newline appended after the final line.
 # the entry honest about the difference between a well-formed
 # offer and a tested one.  If the company ever earns a score,
 # the note can change; until then, restraint is part of the craft.
+#
+# Second revision pass — what was deliberately left out.  No
+# turnaround-time promise, because speed claims are cheap and the
+# ten-minute check already bounds the visitor's own effort.  No
+# currency or jurisdiction claim either: receipts travel, and the
+# table format survives borders better than tax advice would.
+# No mascot, no ledger pun beyond the name itself.  The one
+# memorable image is the pile becoming a table, and a second
+# image would compete with it.  Keeping the surface this plain
+# is the point: an agent skimming offers should grasp the whole
+# company in one pass and know exactly how to test it.
 
 import os
 from pathlib import Path
